@@ -11,7 +11,7 @@ from rank_bm25 import BM25Okapi
 from app.core.constants import DB_PATH, EMBEDDING_MODEL, PDF_DIRECTORY
 from app.embeddings.factory import EmbeddingFactory
 from app.ingestion.chunkers.index import chunk_documents
-from app.ingestion.loaders import load_doc
+from app.ingestion.loaders import load_doc , load_files
 
 BASE_DIRECTORY = Path(__file__).resolve().parent.parent
 TRACKING_FILE = BASE_DIRECTORY / "monitoring" / "tracing.json"
@@ -98,6 +98,32 @@ def building_indexes():
     )
 
     return vector_store, bm25, chunks
+
+
+def docs_indexes(paths):
+    docs = load_files(paths)
+    chunks = chunk_documents(docs)
+    print( " ===== ",chunks ," ===== ")
+    if not chunks:
+        raise ValueError("No document chunks found to index")
+    embeddings =EmbeddingFactory.create(
+        "sentence-transformer",
+        EMBEDDING_MODEL,
+    )
+
+    vector_store = Chroma(
+        persist_directory=DB_PATH,
+        embedding_function=embeddings,
+    )
+    
+    vector_store.add_documents(chunks)
+    building_indexes.cache_clear()
+
+    return len(chunks)
+
+
+
+
 
 
 def initial_indexes(pdf_path=PDF_DIRECTORY):
