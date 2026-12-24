@@ -5,10 +5,11 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, Request
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
+from dotenv import load_dotenv
+load_dotenv()
+
 from app.api import router as api_router
 from app.middleware.request_logger import log_response
-from dotenv import load_dotenv 
-load_dotenv()
 
 # configure logging
 logging.basicConfig(level=os.getenv("LOG_LEVEL", "INFO"))

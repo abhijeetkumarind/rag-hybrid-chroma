@@ -194,5 +194,173 @@
         "status_code": 200,
         "duration_ms": 26.26,
         "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:19:28.100983+00:00",
+        "path": "/docs",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 0.41,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:19:28.333542+00:00",
+        "path": "/openapi.json",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 15.96,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:33:16.277353+00:00",
+        "path": "/api/v1/upload_auto_index",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 14235.21,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:35:10.382569+00:00",
+        "path": "/api/v1/upload_auto_index",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 13186.21,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:36:02.578644+00:00",
+        "path": "/api/v1/chat/stream",
+        "query": {
+            "query": "what is the key skills "
+        },
+        "status_code": 200,
+        "duration_ms": 464.39,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:37:24.349102+00:00",
+        "path": "/api/v1/chat/stream",
+        "query": {
+            "query": "what is totla expreince of abhijeet kumar"
+        },
+        "status_code": 200,
+        "duration_ms": 3.13,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:37:42.469216+00:00",
+        "path": "/api/v1/chat/stream",
+        "query": {
+            "query": "what is address of abhijeet"
+        },
+        "status_code": 200,
+        "duration_ms": 1.75,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:37:59.164268+00:00",
+        "path": "/api/v1/chat/stream",
+        "query": {
+            "query": "what is email address"
+        },
+        "status_code": 200,
+        "duration_ms": 2.83,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:44:10.909242+00:00",
+        "path": "/",
+        "query": {},
+        "status_code": 404,
+        "duration_ms": 3.31,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:44:10.952459+00:00",
+        "path": "/favicon.ico",
+        "query": {},
+        "status_code": 404,
+        "duration_ms": 0.71,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:44:18.321745+00:00",
+        "path": "/docs",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 0.26,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-07-27T13:44:20.369231+00:00",
+        "path": "/openapi.json",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 7.64,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T09:28:20.350405+00:00",
+        "path": "/api/v1/evaluation/metrics",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 5.38,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T16:55:56.300476+00:00",
+        "path": "/api/v1/evaluation/metrics",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 7.65,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T17:05:35.297758+00:00",
+        "path": "/",
+        "query": {},
+        "status_code": 404,
+        "duration_ms": 15.63,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T17:05:35.354228+00:00",
+        "path": "/favicon.ico",
+        "query": {},
+        "status_code": 404,
+        "duration_ms": 0.86,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T17:05:39.940468+00:00",
+        "path": "/docs",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 0.38,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T17:06:03.243210+00:00",
+        "path": "/openapi.json",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 23.33,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T17:06:21.287617+00:00",
+        "path": "/api/v1/evaluation/metrics",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 3.2,
+        "client": "127.0.0.1"
+    },
+    {
+        "timestamp": "2026-12-24T17:07:36.231519+00:00",
+        "path": "/api/v1/evaluation/run",
+        "query": {},
+        "status_code": 200,
+        "duration_ms": 30664.64,
+        "client": "127.0.0.1"
     }
 ]

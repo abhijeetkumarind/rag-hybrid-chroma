@@ -1,9 +1,15 @@
+import os
 from langchain_groq import ChatGroq
 
 
 def get_chat_groq_llm():
+    api_key = os.getenv("GROQ_API_KEY")
+    if not api_key:
+        raise ValueError("GROQ_API_KEY must be set to use the Groq LLM")
+
     return ChatGroq(
-        model='llama-3.3-70b-versatile',
+        model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
         temperature=0.2,
-        api_key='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',
+        api_key=api_key,
     )
+
